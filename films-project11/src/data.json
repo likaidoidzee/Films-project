@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "Beyond Earth",
+    "year": 2019,
+    "type": "Movie",
+    "rating": "PG",
+    "image": "/Rectangle.png"
+  },
+  {
+    "id": 2,
+    "title": "Bottom Gear",
+    "year": 2021,
+    "type": "TV Series",
+    "rating": "PG",
+    "image": "/Rectangle2.png"
+  },
+  {
+    "id": 3,
+    "title": "Undiscovered Cities",
+    "year": 2019,
+    "type": "Movie",
+    "rating": "18+",
+    "image": "/Rectangle3.png"
+  },
+  {
+    "id": 4,
+    "title": "The Great Lands",
+    "year": 2019,
+    "type": "Movie",
+    "rating": "E",
+    "image": "/Rectangle4.png"
+  },
+  {
+    "id": 5,
+    "title": "The Diary",
+    "year": 2019,
+    "type": "TV Series",
+    "rating": "PG",
+    "image": "/Rectangle5.png"
+  },
+  {
+    "id": 6,
+    "title": "Earth’s Untouched",
+    "year": 2017,
+    "type": "TV Series",
+    "rating": "PG",
+    "image": "/Rectangle6.png"
+  },
+  {
+    "id": 7,
+    "title": "No Land Beyond",
+    "year": 2019,
+    "type": "Movie",
+    "rating": "E",
+    "image": "/Rectangle7.png"
+  },
+  {
+    "id": 8,
+    "title": "During The Hunt",
+    "year": 2016,
+    "type": "TV Series",
+    "rating": "PG",
+    "image": "/Rectangle8.png"
+  },
+    {
+    "id": 9,
+    "title": "  Autosport The Series",
+    "year": 2016,
+    "type": "TV Series",
+    "rating": "PG",
+    "image": "/Rectangle9.png"
+  },
+      {
+    "id": 10,
+    "title": "Same Answer II",
+    "year": 2017,
+    "type": "TV Series",
+    "rating": "PG",
+    "image": "/Rectangle10.png"
+  },
+      {
+    "id": 11,
+    "title": "Below Echo",
+    "year": 2016,
+    "type": "TV Series",
+    "rating": "PG",
+    "image": "/Rectangle11.png"
+  }
+]

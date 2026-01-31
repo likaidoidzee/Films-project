@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+}
+
+main {
+  background-color: #10141e;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+img {
+  margin-top: 48px;
+}
+
+.loginDiv {
+  width: 327px;
+  height: 365px;
+  background-color: #161d2f;
+  border-radius: 10px;
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+}
+
+input {
+  all: unset;
+  width: 280px;
+  height: 37px;
+  color: #ffffff;
+  border-bottom: 1px solid #5a698f;
+  padding-left: 10px;
+}
+
+.submitButton {
+  all: unset;
+  background-color: #fc4747;
+  width: 279px;
+  height: 49px;
+  border-radius: 6px;
+  text-align: center;
+  color: white;
+}
+
+span {
+  color: white;
+  margin-right: 10px;
+}
+
+.link {
+  all: unset;
+  color: #fc4747;
+}
+
+p {
+  color: red;
+}
